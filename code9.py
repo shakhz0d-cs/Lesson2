@@ -1,0 +1,9 @@
+s1 = input()
+s2 = input()
+
+pos = s1.rfind(s2)
+
+if pos != -1:
+    s1 = s1[:pos] + s1[pos + len(s2):]
+
+print(s1)
